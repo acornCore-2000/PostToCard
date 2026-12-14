@@ -4,9 +4,6 @@ import { HttpsProxyAgent } from "https-proxy-agent";
 
 
 const router = Router();
-// const proxyAgent = new HttpsProxyAgent(
-//   "http://192.168.49.1:8181"
-// );
 
 
 interface QuoteType {
@@ -103,8 +100,6 @@ router.get("/tweet-info", async (req, res) => {
     const result = await axios.get(
       `https://api.fxtwitter.com/status/${tweetId}`,
       {
-    // httpsAgent: proxyAgent,
-    // proxy: false,
   }
     );
 
